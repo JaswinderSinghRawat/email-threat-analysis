@@ -1,0 +1,80 @@
+Delivered-To: victim@example-corp.com
+Received: from mail-gateway01.example-corp.com (mail-gateway01.example-corp.com [10.20.30.5])
+    by mx.google.com with ESMTPS id q22-20020a17090a
+    for <victim@example-corp.com>;
+    Thu, 16 Jul 2026 10:41:09 -0700 (PDT)
+Received: from smtp-relay77.msoft-secure[.]net (unknown [45.135.132.204])
+    by mail-gateway01.example-corp.com with SMTP id kj83hd
+    for <victim@example-corp.com>;
+    Thu, 16 Jul 2026 10:41:02 -0700 (PDT)
+Received-SPF: fail (google.com: domain of it-support@msoft-secure[.]net does not designate 45.135.132.204 as permitted sender) client-ip=45.135.132.204;
+Authentication-Results: mx.google.com;
+    spf=fail (google.com: domain of it-support@offices-lives[.]com does not designate 45.135.132.204 as permitted sender) smtp.mailfrom=it-support@live365-outlook[.]com;
+    dkim=fail (signature did not verify) header.d=offices-lives[.]com;
+    dmarc=fail (p=REJECT sp=REJECT dis=NONE) header.from=offices-lives[.]com
+From: Microsoft 365 IT Support <it-support@offices-lives[.]com>
+Reply-To: helpdesk-noreply@live365-outlook[.]com
+To: victim@example-corp.com
+Subject: [Action Required] Mailbox Storage Full – Verify to Avoid Suspension
+Date: Thu, 16 Jul 2026 10:40:55 -0700
+Message-ID: <7c1a9f3e-8842-11ee-b8c4-0242ac[.]120002@offices-lives[.]com>
+MIME-Version: 1.0
+X-Mailer: PHPMailer 6.6.0 (https://github.com/PHPMailer/PHPMailer)
+X-Originating-IP: [45.135.132.204]
+X-Priority: 1 (Highest)
+Content-Type: multipart/mixed; boundary="----=_Boundary_9F3A2C1D"
+
+------=_Boundary_9F3A2C1D
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+<html>
+<body style="font-family: Segoe UI, Arial, sans-serif; color:#222; line-height:1.5;">
+
+  <table width="100%" style="background:#0078d4; padding:12px;">
+    <tr><td style="color:#fff; font-size:18px; font-weight:bold;">Microsoft 365</td></tr>
+  </table>
+
+  <p>Dear User,</p>
+
+  <p>Your mailbox has exceeded its storage limit (<b>98% full</b>). Incoming
+  and outgoing emails will be <b>suspended within 24 hours</b> unless you
+  verify your account and free up space.</p>
+
+  <p style="text-align:center; margin:20px 0;">
+    <a href="hxxps://live365-outlook[.]com/mailbox/verify?session=8f3ka92le&amp;user=victim%40example-corp.com"
+       style="background:#0078d4; color:#fff; padding:12px 24px;
+              text-decoration:none; border-radius:4px; font-weight:bold;">
+       Verify My Mailbox Now
+    </a>
+  </p>
+
+  <p>Alternatively, you can review your storage details here:
+  <a href="hxxp://offices-lives[.]com/dashboard/index.php?id=victim@example-corp.com">
+  hxxp://offices-lives[.]com/dashboard</a></p>
+
+  <p>We have also attached your <b>storage usage report</b> for your reference.
+  Please review it and follow the steps in the attached document.</p>
+
+  <p>If you did not request this, you can ignore this message, but note that
+  no action may result in permanent mailbox suspension.</p>
+
+  <p>Thank you,<br>
+  Microsoft 365 Support Team<br>
+  <span style="color:#888; font-size:12px;">This is an automated notification. Please do not reply directly to this email.</span></p>
+
+  <img src="hxxp://track.msoft-secure[.]net/pixel.gif?campaign=mbx_full_wave3&amp;id=victim-corp-8841"
+       width="1" height="1" alt="" style="display:none;">
+
+</body>
+</html>
+
+------=_Boundary_9F3A2C1D
+Content-Type: application/octet-stream; name="Storage_Usage_Report.exe"
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Storage_Usage_Report.exe"
+
+WDVPIVAlQEFQWzRcUFpYNTQoUF4pN0NDKTd9JEVJQ0FSLVNUQU5EQVJELUFOVElWSVJVUy1URVNU
+LUZJTEUhJEgrSCo=
+
+------=_Boundary_9F3A2C1D--
